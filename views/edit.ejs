@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-gray-100">
+    <nav class="bg-gray-800 p-7 sticky top-0 z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <a class="text-red-500 text-2xl font-semibold">Admin Panel</a>
+            <div class="space-x-4">
+                <a href="/home" class="text-white hover:text-gray-300">Home</a>
+                <a href="/Products" class="text-white hover:text-gray-300">Products</a>
+                <a href="/Cart" class="text-white hover:text-gray-300">Cart</a>
+                <a href="/MyAccount" class="text-white hover:text-gray-300">My Account</a>
+            </div>
+        </div>
+    </nav>
+    <div class="flex w-full ml-auto min-h-[calc(100vh-80px)]">
+        <!-- Sidebar -->
+        <div class="w-68 bg-white text-black p-10 flex flex-col">
+            <a href="#create-product" class="block mt-4 hover:font-bold">Create New Product</a>
+            <a href="#delete-product" class="block mt-4 hover:font-bold">Delete Product</a>
+        </div>
+        <div class="flex-1 flex flex-col items-center justify-center p-8">
+            <section id="create-product" class="w-full max-w-lg mb-12 bg-white rounded-lg shadow p-8">
+                <h2 class="text-xl font-bold mb-4 text-gray-800">Create New Product</h2>
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-sm mb-1 font-semibold">Product Name</label>
+                        <input type="text"
+                            class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-violet-400"
+                            placeholder="Enter product name">
+                    </div>
+                    <div>
+                        <label class="block text-sm mb-1 font-semibold">Background Colour</label>
+                        <input type="text"
+                            class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-violet-400"
+                            placeholder="Enter BackgroundColour">
+                    </div>
+                    <div>
+                        <label class="block text-sm mb-1 font-semibold">Price</label>
+                        <input type="number"
+                            class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-violet-400"
+                            placeholder="Enter price">
+                    </div>
+                    <div>
+                        <label class="block text-sm mb-1 font-semibold">Image URL</label>
+                        <input type="text"
+                            class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-violet-400"
+                            placeholder="Paste image URL">
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-violet-500 text-white font-semibold py-2 rounded-lg hover:bg-violet-600 transition-all duration-300">
+                        Create Product
+                    </button>
+                </form>
+            </section>
+            <section id="delete-product" class="w-full max-w-lg bg-white rounded-lg shadow p-8">
+                <h2 class="text-xl font-bold mb-4 text-gray-800">Delete Product</h2>
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-sm mb-1 font-semibold">Product ID or Name</label>
+                        <input type="text"
+                            class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            placeholder="Enter product ID or name">
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-red-500 text-white font-semibold py-2 rounded-lg hover:bg-red-600 transition-all duration-300">
+                        Delete Product
+                    </button>
+                </form>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>

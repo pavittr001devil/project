@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - UrbanCarry</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-gray-100 overflow-x-hidden">
+    <nav class="bg-gray-800 p-7 sticky top-0 z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <a class="text-red-500 text-2xl font-semibold">Cart</a>
+            <div class="space-x-4">
+                <a href="/home" class="text-white hover:text-gray-300">Home</a>
+                <a href="/Products" class="text-white hover:text-gray-300">Products</a>
+                <a href="/MyAccount" class="text-white hover:text-gray-300">My Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex justify-center mt-12">
+        <div class="w-[1160px]">
+            <h2 class="text-2xl font-bold mb-8 text-gray-800">Your Selected Bags</h2>
+            <div class="grid grid-cols-4 gap-10 p-4">
+                <!-- Example cart items, replace with dynamic EJS loop if needed -->
+                <div class="bg-violet-200 h-80 rounded shadow transition-transform duration-300 hover:shadow-xl hover:scale-105 hover:bg-violet-300 flex flex-col items-center p-4 relative">
+                    <button class="absolute top-4 right-3 w-8 h-8 bg-white text-black rounded-full text-xl flex items-center justify-center hover:bg-red-600 transition">
+                        &times;
+                    </button>
+                    <img src="https://img.freepik.com/premium-vector/blue-color-backpack-gradient-vector-white-background-isol_873925-601105.jpg"
+                        alt="Backpack" class="w-40 h-40 object-cover rounded mt-2">
+                    <p class="text-center font-semibold mt-2">BackPack</p>
+                    <p class="text-sm text-gray-700 mt-1">₹999</p>
+                    <div class="flex items-center justify-between w-full mt-2">
+                        <span class="text-sm">Qty: 1</span>
+                        <button class="ml-2 px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 transition">Remove</button>
+                    </div>
+                </div>
+                <div class="bg-orange-200 h-80 rounded shadow transition-transform duration-300 hover:shadow-xl hover:scale-105 hover:bg-orange-300 flex flex-col items-center p-4 relative">
+                    <button class="absolute top-4 right-3 w-8 h-8 bg-white text-black rounded-full text-xl flex items-center justify-center hover:bg-red-600 transition">
+                        &times;
+                    </button>
+                    <img src="https://images-na.ssl-images-amazon.com/images/I/81nwzKeL5JL._UL1500_.jpg"
+                        alt="Handbag" class="w-40 h-40 object-cover rounded mt-2">
+                    <p class="text-center font-semibold mt-2">Hand Bag</p>
+                    <p class="text-sm text-gray-700 mt-1">₹799</p>
+                    <div class="flex items-center justify-between w-full mt-2">
+                        <span class="text-sm">Qty: 2</span>
+                        <button class="ml-2 px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 transition">Remove</button>
+                    </div>
+                </div>
+                <div class="bg-red-200 h-80 rounded shadow transition-transform duration-300 hover:shadow-xl hover:scale-105 hover:bg-red-300 flex flex-col items-center p-4 relative">
+                    <button class="absolute top-4 right-3 w-8 h-8 bg-white text-black rounded-full text-xl flex items-center justify-center hover:bg-red-600 transition">
+                        &times;
+                    </button>
+                    <img src="https://i5.walmartimages.com/seo/MERILER-Small-Sling-Bag-for-Women-Men-Sling-Backpack-Chest-Daypack-Crossbody-Backpack-for-Travel-Sports-Running-Hiking_cfdac6c9-fd8d-4c8e-9ca0-46cfdae666d2.a575238952159c94484b5e59d7237717.jpeg"
+                        alt="Sling Bag" class="w-40 h-40 object-cover rounded mt-2">
+                    <p class="text-center font-semibold mt-2">Sling Bag</p>
+                    <p class="text-sm text-gray-700 mt-1">₹599</p>
+                    <div class="flex items-center justify-between w-full mt-2">
+                        <span class="text-sm">Qty: 1</span>
+                        <button class="ml-2 px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 transition">Remove</button>
+                    </div>
+                </div>
+                <div class="bg-stone-400 h-80 rounded shadow transition-transform duration-300 hover:shadow-xl hover:scale-105 hover:bg-stone-300 flex flex-col items-center p-4 relative">
+                    <button class="absolute top-4 right-3 w-8 h-8 bg-white text-black rounded-full text-xl flex items-center justify-center hover:bg-red-600 transition">
+                        &times;
+                    </button>
+                    <img src="https://www.sudesh-artncrafts.com/wp-content/uploads/2018/10/Duffle-28-1024x1024.jpg"
+                        alt="Duffel Bag" class="w-40 h-40 object-cover rounded mt-2">
+                    <p class="text-center font-semibold mt-2">Duffel Bag</p>
+                    <p class="text-sm text-gray-700 mt-1">₹1299</p>
+                    <div class="flex items-center justify-between w-full mt-2">
+                        <span class="text-sm">Qty: 1</span>
+                        <button class="ml-2 px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 transition">Remove</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Cart summary -->
+            <div class="mt-10 flex justify-end">
+                <div class="bg-white rounded-lg shadow p-6 w-full max-w-sm">
+                    <h3 class="text-xl font-bold mb-4">Order Summary</h3>
+                    <div class="flex justify-between mb-2">
+                        <span>Total Items:</span>
+                        <span>5</span>
+                    </div>
+                    <div class="flex justify-between mb-2">
+                        <span>Discount On MRP:</span>
+                        <span>0</span>
+                    </div>
+                    <div class="flex justify-between mb-2">
+                        <span>Total Price:</span>
+                        <span>₹4695</span>
+                    </div>
+                    <button class="w-full mt-4 bg-red-500 text-white py-2 rounded hover:bg-red-600 transition">Checkout</button>
+                    <p class="text-center text-green-600 font-semibold mt-6">Thanks for buying!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<footer class="w-full text-center py-6 bg-gray-900 text-gray-200 text-sm mt-8">
+    &copy; 2025 <span class="text-red-500 font-semibold">UrbanCarry</span>. All rights reserved. <br>
+    Created by Pavitra Saraswat; <a href="mailto:your.email@example.com" class="underline hover:text-red-400">pavitrasaraswat18@gmail.com</a>
+</footer>
+</html>
