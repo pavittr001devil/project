@@ -7,9 +7,12 @@ const Path = require('path');
 const jwt = require('jsonwebtoken');
 const mongoose = require('mongoose');
 
-mongoose.connect('mongodb://localhost:27017/pavitra')
-    .then(() => console.log('✅ MongoDB connected'))
-    .catch(err => console.error('❌ MongoDB connection error:', err));
+mongoose.connect(process.env.MONGO_URI, {
+  useNewUrlParser: true,
+  useUnifiedTopology: true
+})
+.then(() => console.log("MongoDB connected"))
+.catch(err => console.error("MongoDB connection error:", err));
 
 app.set('view engine', 'ejs');
 app.use(express.json());
@@ -90,4 +93,4 @@ app.get('/products', (req, res) => res.render('product'))
 
 
 
-app.listen(5000)
+app.listen(3000)
